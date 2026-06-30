@@ -1,4 +1,4 @@
-package main.java.org.example;
+package org.example;
 
 import org.example.menu.ConsoleMenu;
 import org.example.model.*;
@@ -11,6 +11,7 @@ public class Main {
         // create shelter object
         Shelter<Animal> shelter = new Shelter<>();
 
+
         // pre-load some data
         shelter.addAnimal(new Dog(new AnimalId(),"Buddy",3));
         shelter.addAnimal(new Cat(new AnimalId(),"Luna",5));
@@ -20,5 +21,6 @@ public class Main {
         ConsoleMenu consoleMenu = new ConsoleMenu(shelter);
         // start the menu loop
         consoleMenu.start();
+
     }
 }

@@ -1,4 +1,4 @@
-package main.java.org.example.menu;
+package org.example.menu;
 
 public record MenuOption(int number,String label) {
 }

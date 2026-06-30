@@ -1,4 +1,4 @@
-package main.java.org.example.shelter;
+package org.example.shelter;
 
 import org.example.model.AdoptionStatus;
 import org.example.model.Animal;
@@ -15,6 +15,13 @@ public class Shelter <T extends Animal>{
 
     public List<T> getAllAnimals(){
         return animals;
+    }
+
+    public Animal getAnimalById(String id){
+        for(T animal : animals){
+            if(animal.getId().toString().equals(id)) return animal;
+        }
+        return null;
     }
 
     public List<T> findBySpecies(String species){

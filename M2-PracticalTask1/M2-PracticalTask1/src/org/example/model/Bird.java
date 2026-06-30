@@ -1,4 +1,4 @@
-package main.java.org.example.model;
+package org.example.model;
 
 public final class Bird extends Animal{
     public Bird(AnimalId id, String name, int age){

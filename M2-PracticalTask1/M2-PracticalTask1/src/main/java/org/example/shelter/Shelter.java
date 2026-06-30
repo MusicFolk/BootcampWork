@@ -1,4 +1,4 @@
-package org.example.shelter;
+package main.java.org.example.shelter;
 
 import org.example.model.AdoptionStatus;
 import org.example.model.Animal;

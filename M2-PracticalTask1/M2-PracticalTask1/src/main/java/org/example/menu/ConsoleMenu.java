@@ -1,4 +1,4 @@
-package org.example.menu;
+package main.java.org.example.menu;
 
 import org.example.model.*;
 import org.example.shelter.Shelter;

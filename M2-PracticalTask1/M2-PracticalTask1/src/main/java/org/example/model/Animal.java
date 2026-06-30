@@ -1,4 +1,4 @@
-package org.example.model;
+package main.java.org.example.model;
 
 public sealed abstract class Animal permits Dog,Cat,Bird,Hamster {
     private final AnimalId id;
